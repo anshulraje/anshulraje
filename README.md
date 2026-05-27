@@ -20,6 +20,7 @@ Most of my recent work lives in private org repos (occupational hazard), but her
 
 | Repo | What it is |
 |------|------------|
+| [claude-command-center](https://github.com/anshulraje/claude-command-center) | Claude Code plugin for multi-repo project orchestration — generates a file-based command center with skills, subagents, and hooks so Claude is always oriented to your project |
 | [Stanley-Controller](https://github.com/anshulraje/Stanley-Controller) | Stanley Controller implementation for smooth path following, used on the Kratos Mars Rover |
 | [follow-the-gap](https://github.com/anshulraje/follow-the-gap) | Follow-the-gap reactive obstacle avoidance, implemented for F1tenth autonomous racing |
 
