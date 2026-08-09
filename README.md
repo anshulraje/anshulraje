@@ -1,6 +1,6 @@
 # Hi, I'm Anshul 👋
 
-I'm a robotics engineer starting my MS in Robotics Engineering at WPI in Fall 2026. I've spent the last five years building things that move — quadruped robots, autonomous race cars, and Mars rovers — and I'm now focused on the perception and autonomy side of robotics.
+I'm a robotics engineer pursuing my MS in Robotics Engineering at WPI, based in Worcester, MA. I've spent the last five years building things that move — quadruped robots, autonomous race cars, and Mars rovers — and I'm now focused on the perception and autonomy side of robotics.
 
 Most of my recent work lives in private org repos (occupational hazard), but here's what I can share.
 
